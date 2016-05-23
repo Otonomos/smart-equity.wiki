@@ -21,13 +21,13 @@ More sober commentators and most members of the community realise that the token
 
 In this respect, Daniel Larrimer, who stood at the cradle of BitShares, perhaps speaks for a broader school of sceptics [when he calls the DAO "Dead-On-Arrival"](https://steemit.com/crypto-news/@dan/is-the-dao-going-to-be-doa): a project fraught with such political, economic, technological and legal shortcomings that it is doomed to fail. Preston Byrne, counsel at [Eric Industries](http://erisindustries.com), in his recent post on ["#TheDAO: Broken But Worth Fixing"](https://prestonbyrne.com/2016/05/17/thedao-dont-walk-away-restructure/) is seen by many to add a voice of reason by identifying one of the key legal shortcomings of The DAO as it is currently conceived:
 
-My very strong suspicion is that the plain-English covenants made on funding proposals, the absence of legal certainty as to what THEDAO actually is and the nebulous and ever-shifting nature of THEDAO’s “membership,” will make it very difficult to properly assign ownership in these projects’ work product.
+> My very strong suspicion is that the plain-English covenants made on funding proposals, the absence of legal certainty as to what THEDAO actually is and the nebulous and ever-shifting nature of THEDAO’s “membership,” will make it very difficult to properly assign ownership in these projects’ work product.
  
-It is this very legal conundrum of The DAO wanting to break free from the legacy intermediation in how working capital is allocated to ventures in need of funding, without The DAO itself having to become a legal entity, that Otonomos proposes to solve.
+It is this very legal conundrum of The DAO wanting to break free from how working capital is currently allocated to ventures in need of funding, whilst preserving legal integrity without The DAO itself having to become a legal entity, that Otonomos proposes to solve.
 
-C. THESIS
+## C. THESIS
 
-Our thesis, which we hope to technologicaly fortify and legally validate, is that (1) The DAO, in contrast to what many seem to assume, does not need to become a body corporate in its own right in order to fund projects, including offline projects, and (2) that despite this lack of legal personality, benefits from the projects it funds can flow back to DTH and a high degree of safeguards about their individual participations can be achieved.
+Our thesis, which we hope to technologically fortify and legally validate, is that (1) The DAO, in contrast to what many seem to assume, does not need to become a body corporate in its own right in order to fund projects, including offline projects, and (2) that despite this lack of legal personality, benefits from the projects it funds can flow back to DTH and a high degree of safeguards about their individual participations can be achieved.
 
 Testing this will provide a template for all future DAOs, and hence ultimately benefit all participants in a post-capitalist, “participalist” economy in which those projects most people want to see happen get funded frictionlessly.
 
