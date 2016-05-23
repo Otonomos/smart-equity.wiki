@@ -22,6 +22,7 @@ The SSE is a key smart contract we interpose between The DAO and its portcos to 
 
 At an operational level, the SSE is envisaged to work as follows according to the concept code we posted in our GitHub:
 
+![](https://github.com/Otonomos/smart-equity/wiki/The-SSE-Process-Flow)
 
 
 **3. The DAO as Decentralised Trust**
