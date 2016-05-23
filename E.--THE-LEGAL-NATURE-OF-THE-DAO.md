@@ -20,7 +20,7 @@ Whilst we coincide with the above legal analysis that The DAO, as currently code
 
 The SSE is a key smart contract we interpose between The DAO and its portcos to automatically enforce payments of dividends ("the DAO%") and sale proceeds upon exit to the DTH and safeguarding their economic interest, without them in any way being shareholders in The DAO or The DAO itself becoming a legal separate entity.  In addition, it gives the DTH a trustless way of allocating working capital to the project they agreed to fund, and a tool to adjudicate spending at the portfolio company level.  Finally, it gives the DTH the ultimate power to pull the plug on projects by halting the drop feeding of the funds under the smart contract.  
 
-At an operational level, the SSE is envisaged to work as follows according to the concept code we posted in our GitHub:
+At an operational level, the SSE is envisaged to work as follows according to the [concept code](https://github.com/Otonomos/smart-equity/blob/master/Contracts/SSE.sol) we posted in our GitHub:
 
 ![](https://github.com/Otonomos/smart-equity/blob/master/Flowcharts/ProcessFlowSSE.png)
 
