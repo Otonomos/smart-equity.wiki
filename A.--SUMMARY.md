@@ -1,8 +1,3 @@
-**Important note to reviewers: this document is provided "AS IS" for prospective DAO Token Holders to review. All smart contracts and DAOs addresses, if present, are placeholders only. This proposal should in no way be construed as legal advice.**
-
-
-##  A. SUMMARY
-
 In this proposal to The DAO, we examine how DAO Token Holders (“DTH”) could achieve the same level of legal safeguards as real-world investors when it allocates Ether to both pure digital unincorporated projects and real-world incorporated ventures (we refer to “online” and “offline” proposals respectively).
 
 We start with an outline of the legal analysis as it relates to the DAO token sale.  We conclude that, irrespective of whether The DAO seeks to fund online or offline proposals, it will be legally stillborn if its token sale is not conducted within existing securities laws. In addition, we identify the authors of The DAO's smart contract as the actors most at risk from securities laws enforcement. We therefore advocate interposing a DAO sponsoring platform under whose regulatory umbrella token sale can be legitimately conducted, and make some suggestions as to potential jurisdictions for such platform.
