@@ -1,0 +1,1 @@
+![](https://github.com/Otonomos/smart-equity/blob/master/ForecastVSActuals.png)
