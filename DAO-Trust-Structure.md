@@ -1,1 +1,0 @@
-![](https://github.com/Otonomos/smart-equity/blob/master/Flowcharts/DAO%20Trust%20structure.png)
