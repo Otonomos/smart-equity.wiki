@@ -15,7 +15,7 @@ Finally, we outline the scope of the project Otonomos would wish to undertake on
 
 ## B. INTRODUCTION
 
-The recent token sale in The DAO has received unprecedented levels of attention, not only from from the crypto-community but also in the mainstream media, for whom the tally of US$ 160mm and counting provided easy headlines (such as [This Company's Boss is A Code and They Just Made 127 Million Dollars](http://futurism.com/this-companys-boss-is-a-code-and-they-just-made-127-million-dollars/) or [“Chiefless Company Rakes In More Than $100 Million] (in http://www.wsj.com/articles/chiefless-company-rakes-in-more-than-100-million-1463399393).
+The recent token sale in The DAO has received unprecedented levels of attention, not only from from the crypto-community but also in the mainstream media, for whom the tally of US$ 160mm and counting provided easy headlines (such as [This Company's Boss is A Code and They Just Made 127 Million Dollars](http://futurism.com/this-companys-boss-is-a-code-and-they-just-made-127-million-dollars/) or [Chiefless Company Rakes In More Than 100 Million Dollars](http://www.wsj.com/articles/chiefless-company-rakes-in-more-than-100-million-1463399393)).
 
 More sober commentators and most members of the community realise that the tokens sold so far are not as such “committed” capital in the traditional sense of real money allocated in a VC-type fund closing, but free optionability to vote on Proposals that could put the amount of Ether raised at work.
 
