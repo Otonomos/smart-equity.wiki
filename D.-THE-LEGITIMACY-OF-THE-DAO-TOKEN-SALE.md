@@ -18,6 +18,8 @@ Such laws are also meant to mitigate the risk of litigation against The DAO. As 
 
 The Ethereum Foundation itself and its principals took ample precautions in this respect: the legal template for its initial coin offering, albeit expensive, significantly helped mitigate the legal risks from Ether nosediving and disgruntled token holders suing.
 
+**Towards a DAO portal**
+
 The example of the Foundation shows that adherence to existing securities laws does not have to stand in the way of radical innovation.  The DAO may have acted with more disregard for applicable laws and it may ultimately be the very authors of its smart contract who could be found in breach of securities laws if regulators were to decide to take enforcement action.  This is a price no intrepid entrepreneur should have to pay.
 
 As painful as it may seem to purists, we advocate token sales to migrate to licensed crowdfunding platforms, whereby the platform sponsor is mandated to conduct the sale under its regulatory umbrella, and even provides the DAOs with the tools to accredit investors, build the offering's book and govern itself by way of a smart-contract powered boardroom.  
