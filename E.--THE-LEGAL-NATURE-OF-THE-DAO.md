@@ -31,19 +31,4 @@ At an operational level, the SSE is envisaged to work as follows according to th
 * This SSE is the central node of the scheme and is also the wallet into which the DTH, and possibly other parties such as traditional VCs or individuals that co-invest wit The DAO, dripfeed the working capital of project.
 * The SSE checks sales revenue against costs, distributes the surplus according to the agreed dividend split, which will reflect the pro rata funding by each of the participating investors, and ultimately apportions the sales proceeds when the project has an exit by way of trade sale or public offering, part of which will also fall to the Founders pro rata their stake in the Project.
 
-Further iterations of the SSE can include options schemes that entitles Founder teams or managers to an increase of their equity, locks can be put on shares to prevent transfer by key team members, liens on shares that have been collateralised can be recorded on blockchain, etc.  
-
-However, at its core, the SSE replaces the claims and safeguards real-world investors negotiate when funding real-world businesses.   
-
-
-
-**3. The DAO as Decentralised Trust**
-
-As such, it is the cornerstone of our proposal and brings The DAO closer to the tried-and-test common law Trust structure, in which the DTH are beneficiaries of a trust that puts their assets to work, without however centralising all economic and political decision making in the hands of the trustee.  
-
-
-
-
-The SSE acts as the trustless adjudicator of the performance of the projects funded by The DAO.
-
-(“portcos”). This SSC has the double function of (1) acting as a trustless budget management tool to administer the Ether allocted per project, and (2) safeguard that DTH receive dividends and sales proceed when a project exits pro rata their contributions to the project.
+Further iterations of the SSE can include options schemes that entitle Founder teams or managers to an increase of their equity, locks can be put on shares to prevent transfer by key team members, liens on shares that have been collateralised can be recorded on blockchain, etc. and budget towards the further open-source development of the SSE is a major component of our Proposal to The DAO.
