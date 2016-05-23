@@ -1,1 +1,1 @@
-![](https://github.com/Otonomos/smart-equity/blob/master/ProcessFlowSSE.png)
+![](https://github.com/Otonomos/smart-equity/blob/master/Flowcharts/ProcessFlowSSE.png)
