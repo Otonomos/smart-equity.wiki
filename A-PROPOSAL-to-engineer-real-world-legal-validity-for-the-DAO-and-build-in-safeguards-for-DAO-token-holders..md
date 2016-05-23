@@ -27,7 +27,9 @@ It is this very legal conundrum of The DAO wanting to break free from how workin
 
 ## C. THESIS
 
-Our thesis, which we hope to technologically fortify and legally validate, is that (1) The DAO, in contrast to what many seem to assume, does not need to become a body corporate in its own right in order to fund projects, including offline projects, and (2) that despite this lack of legal personality, benefits from the projects it funds can flow back to DTH and a high degree of safeguards about their individual participations can be achieved.
+Our thesis, which we hope to technologically fortify and legally validate, is that 
+1. The DAO, in contrast to what many seem to assume, does not need to become a body corporate in its own right in order to fund projects, including offline projects; and
+2. that despite this lack of legal personality, benefits from the projects it funds can flow back to DTH and a high degree of safeguards about their individual participations can be achieved.
 
 Testing this will provide a template for all future DAOs, and hence ultimately benefit all participants in a post-capitalist, “participalist” economy in which those projects most people want to see happen get funded frictionlessly.
 
