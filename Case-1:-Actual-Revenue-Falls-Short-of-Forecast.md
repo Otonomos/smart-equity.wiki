@@ -1,1 +1,1 @@
-![](https://github.com/Otonomos/smart-equity/blob/master/case1.png)
+![](https://github.com/Otonomos/smart-equity/blob/master/Flowcharts/case1.png)
