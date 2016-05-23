@@ -2,7 +2,7 @@ In this chapter, we ask if by affording both DTH and The DOA's sponsors the prot
 
 Our thesis is that whilst this is doable, it is neither necessary nor desirable, and we propose a specific smart contract that aims to replicate the safeguards and rights shareholders enjoy under traditional corporate law to DTH in a non-incorporated DAO.
 
-**Is The DAO a Legal Persona?**
+**1.  Is The DAO a Legal Persona?**
 
 Preston Byrne, in his blog post quoted [above](https://prestonbyrne.com/2016/05/17/thedao-dont-walk-away-restructure/), states that the DAO is not a "legal person", which he defines as having its "own agency" allowing it to e.g. own property or perform "legally meaningful actions".
 
@@ -14,13 +14,20 @@ He seems to conclude that, unless The DAO acquires a legal persona, it will be v
 
 To bestow on the DTH the type of ownership rights that give traditional investors a pro rata claim on the economic output of a venture, this logic seems to imply that it is inevitable that they would all have to become shareholders in an separate legal entity to which they agreed to adhere.  In other words: The DAO needs to incorporate.
 
-**Introducing Smart Synthetic Equity**
+**2.  Introducing Smart Synthetic Equity**
 
 Whilst we coincide with the above legal analysis that The DAO, as currently coded, falls short of being a "body corporate" with legal personality separate from that of the DTH, we believe smart contracts can replicate the legacy shareholder rights, including the right to receive a pro-rated dividend and benefit in the economic upside from a sale of the projects the funded.
 
-The SSE is a key smart contract we interpose between The DAO and its portcos to automatically enforce payments of dividends to the DTH and safeguarding their economic interest, without them in any way being shareholders in The DAO or The DAO itself becoming a legal separate entity.
+The SSE is a key smart contract we interpose between The DAO and its portcos to automatically enforce payments of dividends ("the DAO%") and sale proceeds upon exit to the DTH and safeguarding their economic interest, without them in any way being shareholders in The DAO or The DAO itself becoming a legal separate entity.  In addition, it gives the DTH a trustless way of allocating working capital to the project they agreed to fund, and a tool to adjudicate spending at the portfolio company level.  Finally, it gives the DTH the ultimate power to pull the plug on projects by halting the drop feeding of the funds under the smart contract.  
 
-As such, it is the cornerstone of our proposal and brings The DAO closer to a tried-and-test common law Trust structure, in which the DTH are beneficiaries of a trust that puts their assets to work, without however the centralising all economic and political decision making in the hands of the trustee.
+At an operational level, the SSE is envisaged to work as follows according to the concept code we posted in our GitHub:
+
+
+
+**3. The DAO as Decentralised Trust**
+
+As such, it is the cornerstone of our proposal and brings The DAO closer to the tried-and-test common law Trust structure, in which the DTH are beneficiaries of a trust that puts their assets to work, without however centralising all economic and political decision making in the hands of the trustee.  
+
 
 
 
