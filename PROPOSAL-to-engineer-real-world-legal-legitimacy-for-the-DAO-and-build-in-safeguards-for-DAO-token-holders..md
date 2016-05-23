@@ -1,8 +1,14 @@
-# PROPOSAL to engineer real-world legal legitimacy for the DAO and build in safeguards for DAO token holders.
+Important note to reviewers: this document is provided "AS IS" for prospective DAO Token Holders to review.
+                                                
+All smart contracts and DAOs addresses, if present, are placeholders only.
+
+This proposal should in no way be construed as legal advice and relied upon as such.
 
 ##  A. SUMMARY
 
-In this proposal to The DAO, we examine how DAO Token Holders (“DTH”) could achieve the same level of safeguards as real-world investors when it allocates Ether to projects — both pure digital and real-world (we refer to “online” and “offline” projects respectively).
+In this proposal to The DAO, we examine how DAO Token Holders (“DTH”) could achieve the same level of legal safeguards as real-world investors when it allocates Ether to both pure digital unincorporated projects and real-world incorporated ventures (we refer to “online” and “offline” proposals respectively).
+
+We start with an outline of the legal analysis as it relates to the DAO token sale.  We conclude that, irrespective of whether The DAO seeks to funds online or offline proposals, The DAO will be stillborn if the token sale is not conducted within the 
 
 We introduce the concept of “synthetic equity smart contract (“SESC”) — the code of wich we provide — which is meant to synthetically replicate the carry Venture Capital (“VC”)-type investors receive from their portfolio companies (“portcos”). This SESC has the double function of (1) acting as a trustless budget management tool to administer the Ether allocted per project, and (2) safeguard that DTH receive dividends and sales proceed when a project exits pro rata their contributions to the project.
 
