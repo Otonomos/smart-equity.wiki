@@ -12,24 +12,13 @@ One reason why there is no legal personality is that there is no "agreement, in 
 
 He seems to conclude that, unless The DAO acquires a legal persona, it will be very difficult to properly assign ownership and hence receive dividends (the DAO%) in the projects The DAO funds.  
 
-To bestow on the DTH the type of ownership rights that give traditional investors a pro rata claim on the economic output of a venture, the above logic seems to imply that it is inevitable that they would all have to become shareholders in an entity to which they agreed to adhere.
+To bestow on the DTH the type of ownership rights that give traditional investors a pro rata claim on the economic output of a venture, this logic seems to imply that it is inevitable that they would all have to become shareholders in an separate legal entity to which they agreed to adhere.  In other words: The DAO needs to incorporate.
 
-Whilst we coincide with the legal analysis that The DAO, as currently coded, falls short of being a "body corporate" with legal personality separate from that if the DTH, we believe smart contracts can replicate the legacy shareholder rights, including the right to receive a pro-rated dividend and benefit in the economic upside from a sale of the projects the funded, 
+**Introducing the Smart Synthetic Equity **
 
+Whilst we coincide with the above legal analysis that The DAO, as currently coded, falls short of being a "body corporate" with legal personality separate from that of the DTH, we believe smart contracts can replicate the legacy shareholder rights, including the right to receive a pro-rated dividend and benefit in the economic upside from a sale of the projects the funded.
 
-For this to be made to work, DTH would need to adhere to some form of shareholder agreement 
-
-, i.e. 
-
-In our analysis, the argument that The DAO does not have legal personality, at least not in the sense of being a "body corporate" with a personality that can act separately from its "owners", 
-
-
-
-
-
-, however our proposal to The DAO was meant to corroborate our thesis by seeking formal legal advice.
-
-
+Doing so achieves two objectives: 
 
 
 Here, we introduced the concept of the “smart synthetic contract (“SSC”) — the code of wich we provide — which is meant to synthetically replicate the carry Venture Capital (“VC”)-type investors receive from their portfolio companies (“portcos”). This SSC has the double function of (1) acting as a trustless budget management tool to administer the Ether allocted per project, and (2) safeguard that DTH receive dividends and sales proceed when a project exits pro rata their contributions to the project.
