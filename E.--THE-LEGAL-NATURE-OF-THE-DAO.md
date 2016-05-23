@@ -22,7 +22,19 @@ The SSE is a key smart contract we interpose between The DAO and its portcos to 
 
 At an operational level, the SSE is envisaged to work as follows according to the concept code we posted in our GitHub:
 
-![](https://github.com/Otonomos/smart-equity/wiki/The-SSE-Process-Flow)
+![](https://github.com/Otonomos/smart-equity/blob/master/Flowcharts/ProcessFlowSSE.png)
+
+* To the left, we listed the Project Owner.  This can be either a legal entity, i.e. an incorporated real-world company, a virtual entity, being an unincorporated collaborative Ethereum project, or an individual, for instance a researcher of a project that contributes to Ethereum's core protocol.
+* The Project Owner adds four ingredients to the basic SSE smart contract creation: how much equity the Founders of the project retain, the accounts payable of the project, the revenue forecasts and the dividend terms.
+* Once the contract is authored, it constantly checks against the project's actual payables, P&L, and revenue metrics for the specified periods if time (only payables for the initial period 1 to n, and payables and receivables over the subsequent periods n to N).
+* Revenue comes from the Consumers bottom centre.  These can be individuals or companies who pay for the Project's services.  In the digital context, this could be transactions volumes.  For more traditional businesses, this could be invoiced sales revenue from products or services it offers B2C or B2B.  Key is that all revenue flows back into the SSE.
+* This SSE is the central node of the scheme and is also the wallet into which the DTH, and possibly other parties such as traditional VCs or individuals that co-invest wit The DAO, dripfeed the working capital of project.
+* The SSE checks sales revenue against costs, distributes the surplus according to the agreed dividend split, which will reflect the pro rata funding by each of the participating investors, and ultimately apportions the sales proceeds when the project has an exit by way of trade sale or public offering, part of which will also fall to the Founders pro rata their stake in the Project.
+
+Further iterations of the SSE can include options schemes that entitles Founder teams or managers to an increase of their equity, locks can be put on shares to prevent transfer by key team members, liens on shares that have been collateralised can be recorded on blockchain, etc.  
+
+However, at its core, the SSE replaces the claims and safeguards real-world investors negotiate when funding real-world businesses.   
+
 
 
 **3. The DAO as Decentralised Trust**
