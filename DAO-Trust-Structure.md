@@ -1,0 +1,1 @@
+![dsfsfsf](https://github.com/Otonomos/smart-equity/blob/master/Copy%20of%20DAO%20Trust.png)
