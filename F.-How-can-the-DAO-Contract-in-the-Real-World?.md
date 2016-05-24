@@ -1,7 +1,7 @@
-At its core, the SSE we proposed in Section E. can replicate the economic claims real-world investors enjoy when funding real-world businesses, without the need for the DTH to become shareholders or members in the DAO as a separate legal entity.
+At its core, the SSE we proposed in the previous section aims to replicate the economic claims real-world investors enjoy when funding real-world businesses, without the need for the DTH to become shareholders or members in the DAO as a separate legal entity.
 
 ### The DAO: Avoid Relapse 
-In this context, there are many reasons why The DAO itself may not want to incorporate as a legal entity.  
+Indeed, there are many reasons why The DAO itself may not want to incorporate as a legal entity.  
 
 1. Doing so would anchor it in a real-world jurisdiction and it is difficult to see how the thousands of DTH could reach consensus on what jurisdiction works for them from a regulatory and individual tax point of view. 
  
