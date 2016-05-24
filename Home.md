@@ -5,16 +5,16 @@
 
 TABLE OF CONTENTS
 
-A. SUMMARY
+A. [SUMMARY](https://github.com/Otonomos/smart-equity/wiki/A.--SUMMARY)
 
-B. INTRODUCTION
+B. [INTRODUCTION](https://github.com/Otonomos/smart-equity/wiki/B.-INTRODUCTION)
 
-C. THESIS
+C. [THESIS](https://github.com/Otonomos/smart-equity/wiki/C.-THESIS)
 
-D. THE LEGITIMACY OF THE DAO TOKEN SALE
+D. [THE LEGITIMACY OF THE DAO TOKEN SALE](https://github.com/Otonomos/smart-equity/wiki/D.-THE-LEGITIMACY-OF-THE-DAO-TOKEN-SALE)
 
-E. HOW TO SAFEGUARD THE TOKENHOLDERS' ECONOMIC CLAIMS?
+E. [HOW TO SAFEGUARD THE TOKENHOLDERS' ECONOMIC CLAIMS?](https://github.com/Otonomos/smart-equity/wiki/E.--HOW-TO-SAFEGUARD-TOKENHOLDERS'-ECONOMIC-CLAIMS%3F)
 
-F. HOW CAN THE DAO CONTRACT IN THE REAL WORLD?
+F. [HOW CAN THE DAO CONTRACT IN THE REAL WORLD?](https://github.com/Otonomos/smart-equity/wiki/F.-HOW-CAN-THE-DAO-CONTRACT-IN-THE-REAL-WORLD%3F)
 
-G. OTONOMOS PROPOSAL TO THE DAO
+G. [OTONOMOS PROPOSAL TO THE DAO](https://github.com/Otonomos/smart-equity/wiki/G.-OTONOMOS-PROPOSAL-TO-THE-DAO)
