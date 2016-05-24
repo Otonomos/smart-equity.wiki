@@ -30,4 +30,4 @@ In essence, the DAT is an Ethereum-powered version of the tried-and-tested commo
 
 As part of our Proposal to The DAO, we propose to conduct a formal legal review of the validity of the DAT for the role we have in mind for it: as the real-world interlocutor between The DAO as unincorporated entity and the real-world projects The DAO is looking to fund.
 
-[Next - Otonomos Proposal to The DAO](https://github.com/Otonomos/smart-equity/wiki/G.-Otonomos-Proposal-to-The-DAO)
+[Next - Otonomos Proposal to The DAO](https://github.com/Otonomos/smart-equity/wiki/G.-Proposal-to-The-DAO)
