@@ -29,3 +29,5 @@ In essence, the DAT is an Ethereum-powered version of the tried-and-tested commo
 * Know-Your-Customer is done at the trust level, with the identity smart contract conducting a KYC check on the beneficiaries of the trust.  However the identity of the beneficiaries can in most circumstances remain undisclosed to the public, with only the trust company having access to beneficiaries' data (data which at Otonomos we encrypt and store on IPFS using our [identity smart contract](https://github.com/Otonomos/otoPersona/blob/master/persona.sol) for company incorporations).
 
 As part of our Proposal to The DAO, we propose to conduct a formal legal review of the validity of the DAT for the role we have in mind for it: as the real-world interlocutor between The DAO as unincorporated entity and the real-world projects The DAO is looking to fund.
+
+[NEXT](https://github.com/Otonomos/smart-equity/wiki/Forecast-vs-Actuals-Comparator)
