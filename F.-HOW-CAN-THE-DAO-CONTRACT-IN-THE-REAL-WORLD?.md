@@ -9,7 +9,7 @@ However, there is a major trade-off: if the DAO is void of legal persona, it can
 ### Meet DAT
 It is at this stage that we like to introduce DAT: our Decentralised Autonomous Trust, a modified version of our company smart contracts that enable the DTH, as beneficiaries of a real-world trust, to replicate the voting rights as if they were shareholders in an actual company, without there being a formal legal relationship between the DTH.
 
-In essence, the DAT is an Ethereum-powered version of the tried-and-tested common law trust, but with smart contracts removing the element of centralisation of economic and political power vested in the traditional trustee.  
+In essence, the DAT is an Ethereum-powered version of the tried-and-tested common law trust, but with smart contracts removing the element of centralisation of economic and political power vested in the traditional trustee.  We have posted the concept trust smart contract for review [here](https://github.com/Otonomos/smart-equity/blob/master/Contracts/Trust.sol).
 
 ![](https://raw.githubusercontent.com/Otonomos/smart-equity/master/Flowcharts/DAO%20Trust.png)
 
@@ -19,6 +19,6 @@ In essence, the DAT is an Ethereum-powered version of the tried-and-tested commo
 * As beneficiaries in the trust, DTH can receive dividends from the assets the trust invests on its behalf, and ultimately benefit from sales proceeds upon exit of any of its portfolio companies.
 * The DAT Resolution contract, the basic concept code of which we post for review here, ensures the real-world trustee (an authorised trust service provider e.g, Otonomos (Hong Kong) Limited), is at the full mercy of the DTH, who can appoint and remove trustees by consensus amongst the entire DTH or the subset of DTH who funded the trust.
 * In this respect, the SSE discussed above (see   ) gives beneficiaries a tool to control the budget and funding at the trust level, in addition to the portfolio company level.
-* Know-Your-Customer is done at the trust level, with the trust smart contract conducting a KYC check on the beneficiaries of the trust.  However the identity of the beneficiaries can in most circumstances remain undisclosed to the public, with only the trust company having access to beneficiaries' data (data which at Otonomos we encrypt and store on IPFS in the context of company incorporations).
+* Know-Your-Customer is done at the trust level, with the trust smart contract conducting a KYC check on the beneficiaries of the trust.  However the identity of the beneficiaries can in most circumstances remain undisclosed to the public, with only the trust company having access to beneficiaries' data (data which at Otonomos we encrypt and store on IPFS using our identity smart contract for company incorporations).
 
 As part of our Proposal to The DAO, we propose to conduct a formal legal review of the validity of the DAT for the role we have in mind for it: as the real-world interlocutor between The DAO as unincorporated entity and the real-world projects The DAO is looking to fund.
