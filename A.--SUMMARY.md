@@ -7,3 +7,5 @@ We then move on the a legal analysis of the position of the DTH themselves.  Her
 We aimed to engineer this both legally and technologically such that there is no requirement for the DTH to become shareholders or members in a legal entity (hence: “synthetic equity”). This in turn avoids the need for the DAO to become some form of body corporate in its own right. Key to our solution is the notion of a “trustless” trust structure: in the same way that the blockchain allows for trustless transactions, we introduce a smart contract-based governance protocol for the appointment, dismissal, and overall investment mandate of a real-world trustee who acts on behalf of the DTH as beneficiaries of a decentralised trust.
 
 Finally, we outline the scope of the project Otonomos would wish to undertake on behalf of the DTH to legally fortity our solution and further develop its code repository, eating our own cake by making our budget for the projects subject to the smart contract checks and balances of the SSC.
+
+[NEXT](https://github.com/Otonomos/smart-equity/wiki/B.-INTRODUCTION)
