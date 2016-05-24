@@ -43,17 +43,23 @@ Otonomos would like to apply for a grant from The DAO to:
 
 **Legal validation**
 
-Otonomos would take it upon itself to do the necessary research and marshall the required resources with the aim to settle on a legally valid operational mode for The DAO.  
+Otonomos would take it upon itself to do the necessary legal research and marshall the required resources with the aim to settle on a legally valid operational mode for The DAO.  
 
 This validation would include:
 
 * an overview of the jurisdictions which are least resistant to The DAO’s funding model and investment activities
-* outside counsel legal opinion on our proposed legal template for the DAO, including the relationship between DTH as beneficiaries of the trust, the optimal deed for the DAT, and the jurisdictional, legal and tax aspects of the DAT
+* outside counsel legal opinion on our proposed legal template for the DAO
 * a model set of governance protocols and smart resolutions for The DAO
-* a model set of by-laws and constitutional documents for real-world companies that want to submit proposals for funding to The DAO/future DAOs.
+* a further examination of the trust structure and how it applies to the relationship between DTH as beneficiaries of a decentralised autonomous trust (DAT)
+* the optimal deed for the DAT, and the jurisdictional, legal and tax aspects of the DAT including the optimal structure and jurisdiction of the trustee 
+* a model set of by-laws and constitutional documents for real-world companies that want to submit proposals for funding to The DAO
 
 **Dashboard development**
+* a modification of the existing Otonomos dashboard offered to incorporated companies to accommodate for the specific structure of The DAO
+* a full code repository of all smart contracts related to the governance of The DAO hosted on the Otonomos dashboard
+* a full suite of smart contracts that incorporate the trust and governs the relationship between the trust and the DTH as its beneficiaries, including the resolution and trust smart contracts and the identity smart contract as adapted for the DTH
 
+**Estimated budget**
 We estimate for an overall budget of US$500,000.  
 
 We propose a tiered funding with a first tranche of US$200,000 by end of May and a further tranche of US$300,000 by end June, subject to the deliverables specified under the section on “Timeline” below.  All funding would be to a designated Ether wallet controlled by Otonomos as a company.
