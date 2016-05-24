@@ -13,7 +13,7 @@ C. [Thesis](https://github.com/Otonomos/smart-equity/wiki/C.-THESIS)
 
 D. [The Legitimacy of the DAO Token Sale](https://github.com/Otonomos/smart-equity/wiki/D.-THE-LEGITIMACY-OF-THE-DAO-TOKEN-SALE)
 
-E. [How to Safeguard Tokenholders' Economic Claims?](https://github.com/Otonomos/smart-equity/wiki/E.--HOW-TO-SAFEGUARD-TOKENHOLDERS'-ECONOMIC-CLAIMS%3F)
+E. [How to Safeguard Tokenholders' Economic Claims?](https://github.com/Otonomos/smart-equity/wiki/E.-How-to-Safeguard-Tokenholders'-Economics-Claims%3F)
 
 F. [How can the DAO Contract in the Real World?](https://github.com/Otonomos/smart-equity/wiki/F.-HOW-CAN-THE-DAO-CONTRACT-IN-THE-REAL-WORLD%3F)
 
