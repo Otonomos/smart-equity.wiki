@@ -1,7 +1,8 @@
 ![](https://github.com/Otonomos/smart-equity/blob/master/Assets/LOGOJPG.jpg)
 # PROPOSAL - ENGINEERING REAL WORLD LEGAL VALIDITY FOR THE DAO
 
-**Important note to reviewers: this document is provided "AS IS" for prospective DAO Token Holders to review. All smart contracts and DAOs addresses, if present, are placeholders only. This proposal should in no way be construed as legal advice.**
+**Important note to reviewers: this document is provided "AS IS" for prospective DAO Token Holders to review. All smart contracts code submitted as part of this proposal is concept only and has yet to be verified and validated and should therefore not be considered production-ready. This proposal should in no way be construed as legal advice.**
+
 
 TABLE OF CONTENTS
 
