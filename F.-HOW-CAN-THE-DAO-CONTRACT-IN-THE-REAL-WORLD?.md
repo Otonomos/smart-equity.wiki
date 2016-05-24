@@ -30,5 +30,5 @@ the DTH are beneficiaries of a trust that puts their assets to work, without how
 Combined with the SSE, this Trust Smart Contract removes or at least aims to dramatically diminish the classic agency problem identified in economics, in which an agent in possession of asymmetric information can extract excessive rents from its principals and - in the worst of cases - run away with funds he or she has been entrusted with.
 
 
-
 ![](https://raw.githubusercontent.com/Otonomos/smart-equity/master/Flowcharts/DAO%20Trust.png)
+Full image: https://raw.githubusercontent.com/Otonomos/smart-equity/master/Flowcharts/DAO%20Trust.png
