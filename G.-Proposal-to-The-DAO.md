@@ -62,7 +62,7 @@ This validation would include:
 
 **Estimated budget**
 
-* We estimate for an overall budget of US$500,000.  
+* We estimate for an overall budget of **US00,000**.  
 * We propose a tiered funding with a first tranche of US$200,000 by end of May and a further tranche of US$300,000 by end June, subject to the deliverables specified under the section on “Timeline” below.  
 
 ### c.  Accountability and Deliverable
@@ -73,8 +73,12 @@ We would make our findings and results, including model code that takes into acc
 
 ### d.  Timeline
 
-We have already reached out to some of the world’s most respected legal authorities on trust structures, have put request for proposal out to 5 top tier legal firms, and are liaising with Stanford University’s CodeX Smart Contracts group, where the idea for Otonomos was born back in 2014, to provide research assistance and legal support.  
+We have already reached out to some of the world’s most respected legal authorities on trust structures, have put request for proposal out to 5 top tier global legal firms, and are liaising with Stanford University’s CodeX Smart Contracts group, where the idea for Otonomos was born back in 2014, to provide research assistance and legal support.  
 
-Our CEO will take personal ownership of this project and we aim to have preliminary results published by the middle of June, with a finally settled template by September at the very latest.
+Our CEO will take personal ownership of this project and we aim to have preliminary results published by the middle of June, with a settled legal template by September.
+
+On the development side, we aim to launch working dashboard for The DAO in early June, shortly after the close of The DAO token sale, with further releases in lockstep with the legal comfort we receive on how we can structure real-world investments for The DAO.
+
+
 
 [Next - ANNEXES](https://github.com/Otonomos/smart-equity/wiki/Z.-Appendix---Case-1:-Actual-Revenue-Falls-Short-of-Forecast)
