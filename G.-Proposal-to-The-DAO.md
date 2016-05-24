@@ -1,6 +1,6 @@
 ## 1. About Otonomos
 
-### a. Founded by Wall Street disillusionists x Ethereum smart contract authors
+### a. Wall Street disillusionists x Ethereum smart contract authors
 * Otonomos BCC Pte. Ltd. (“the Company”) was founded in 2014 and is headquartered in Singapore, with offices in Hong Kong and London.
 * The Founder, Han (Verstraete), has a proven track record as entrepreneur with several ventures behind him and experience in the incorporation and offshore fund markets when he was at Goldman Sachs earlier in his career. Han has been based in Singapore since 2013 after spending most of his professional life in London, where he read a LL.M. at the London School of Economics in 1994-95. 
 * In July 2015, Otonomos graduated from the FinTech Startupbootcamp Singapore.
