@@ -17,4 +17,5 @@
 * As a user, the first step to get access to your share wallet, is to go through the onboarding process. This involves a typical AML / KYC check, after which a private share wallet is created.
 * As part of the onboarding process, each user is assigned a randomly generated private key. This Private Key is the password with which a user can authorize any action on the dashboard.
 
+[NEXT](https://github.com/Otonomos/smart-equity/wiki/The-SSE-Process-Flow)
 
