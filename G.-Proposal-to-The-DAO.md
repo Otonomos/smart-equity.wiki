@@ -55,18 +55,21 @@ This validation would include:
 * a model set of by-laws and constitutional documents for real-world companies that want to submit proposals for funding to The DAO
 
 **Dashboard development**
-* a modification of the existing Otonomos dashboard offered to incorporated companies to accommodate for the specific structure of The DAO
-* a full code repository of all smart contracts related to the governance of The DAO hosted on the Otonomos dashboard
-* a full suite of smart contracts that incorporate the trust and governs the relationship between the trust and the DTH as its beneficiaries, including the resolution and trust smart contracts and the identity smart contract as adapted for the DTH
+* a modification of the existing Otonomos dashboard offered to incorporated companies to accommodate for the specific structure of The DAO, with the view to giving DTH a front-end window to vote on proposals and monitor the projects it agreed to fund 
+* development of an aggregate view function that allows each DTH to see the projects funded by The DAO or a subset of DTH
+* a full code repository of all smart contracts related to the governance of The DAO
+* a full suite of smart contracts that incorporate the DAT and govern the relationship between the DAT and the DTH as its beneficiaries, including the resolution and trust smart contracts and the identity smart contract
 
 **Estimated budget**
-We estimate for an overall budget of US$500,000.  
 
-We propose a tiered funding with a first tranche of US$200,000 by end of May and a further tranche of US$300,000 by end June, subject to the deliverables specified under the section on “Timeline” below.  All funding would be to a designated Ether wallet controlled by Otonomos as a company.
+* We estimate for an overall budget of US$500,000.  
+* We propose a tiered funding with a first tranche of US$200,000 by end of May and a further tranche of US$300,000 by end June, subject to the deliverables specified under the section on “Timeline” below.  
 
-### c.  Accountability 
+### c.  Accountability and Deliverable
 
-We would fully account for how we spent the grant with a full breakdown of project-related expenses, and make our findings and results, including model code that takes into account the settled legal structure for the DAO, available on GitHub for the benefit of the wider Ethereum community.
+All funding would be to a designated Ether wallet controlled by Otonomos as a company, and we would apply the Otonomos-developed Smart Synthetic Equity contract to allow DTH control over how the funding is allocated and used.
+
+We would make our findings and results, including model code that takes into account the settled legal structure for the DAO, available on GitHub for the benefit of the wider Ethereum community.
 
 ### d.  Timeline
 
