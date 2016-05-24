@@ -12,15 +12,19 @@ One reason why there is no legal personality is that there is no "agreement, in 
 
 He seems to conclude that, unless The DAO acquires a legal persona, it will be very difficult to properly assign ownership and hence receive dividends (the DAO%) in the projects The DAO funds.  
 
-To bestow on the DTH the type of ownership rights that give traditional investors a pro rata claim on the economic output of a venture, this logic seems to imply that it is inevitable that they would all have to become shareholders in an separate legal entity to which they agreed to adhere.  In other words: The DAO needs to incorporate.
+This logic seems to imply that, in order to bestow on the DTH the type of ownership rights that give traditional investors a pro rata claim on the economic output of a venture, it is inevitable that they would all have to become shareholders in an separate legal entity to which they agreed to adhere.  In other words: The DAO needs to incorporate.
 
 **2.  Introducing Smart Synthetic Equity**
 
-Whilst we coincide with the above legal analysis that The DAO, as currently coded, falls short of being a "body corporate" with legal personality separate from that of the DTH, we believe smart contracts can replicate the legacy shareholder rights, including the right to receive a pro-rated dividend and benefit in the economic upside from a sale of the projects the funded.
+Whilst we coincide that The DAO, as currently coded, falls short of being a "body corporate", we believe traditional shareholder rights, including their right to receive a pro-rated dividend and benefit in the economic upside from a sale of the projects the funded, can be replicated without The DAO itself acquiring legal personality.
 
-The SSE is a key smart contract we interpose between The DAO and its portfolio company investments to automatically enforce payments of dividends ("the DAO%") and sale proceeds upon exit to the DTH and safeguarding their economic interest, without them in any way being shareholders in The DAO or The DAO itself becoming a legal separate entity.  In addition, it gives the DTH a trustless way of allocating working capital to the project they agreed to fund, and a tool to adjudicate spending at the portfolio company level.  Finally, it gives the DTH the ultimate power to pull the plug on projects by halting the drop feeding of the funds under the smart contract.  
+We propose to achieve this by deploying a Smart Synthetic Equity ("SSE") smart contract, for which we provided the [concept code](https://github.com/Otonomos/smart-equity/blob/master/Contracts/SSE.sol) in our GitHub.  
 
-At an operational level, the SSE is envisaged to work as follows according to the [concept code](https://github.com/Otonomos/smart-equity/blob/master/Contracts/SSE.sol) we posted in our GitHub:
+The SSE is a key smart contract we interpose between The DAO and its portfolio company investments to automatically enforce payments of dividends ("the DAO%") to the DTH and have them share in sale proceeds upon exit, without them in any way being shareholders in The DAO or The DAO itself becoming a legal separate entity.  
+
+In addition, it gives the DTH a way of drip-feeding working capital to the projects they agreed to fund, and a tool to adjudicate spending at the portfolio company level.  Finally, it gives the DTH the ultimate power to pull the plug on projects.
+
+At an operational level, the SSE is envisaged to work as follows:
 
 ![](https://github.com/Otonomos/smart-equity/blob/master/Flowcharts/ProcessFlowSSE.png)
 
@@ -33,7 +37,7 @@ At an operational level, the SSE is envisaged to work as follows according to th
 * This SSE is the central node of the scheme and is also the wallet into which the DTH, and possibly other parties such as traditional VCs or individuals that co-invest wit The DAO, dripfeed the working capital of project.
 * The SSE checks sales revenue against costs, distributes the surplus according to the agreed dividend split, which will reflect the pro rata funding by each of the participating investors, and ultimately apportions the sales proceeds when the project has an exit by way of trade sale or public offering, part of which will also fall to the Founders pro rata their stake in the Project.
 
-At this point it would be prudent to point out that the above design is still very much in its infancy and further research and analysis into how VCs actively manage their investments, needs to be done.  
+We have included 3 use cases in the Annex to this Proposal of how this control mechanism could work.  Please note that at this point the contract design is still very much a concept and further research and analysis into how VCs actively manage their investments needs to be done.
 
 Further iterations of the SSE can include options schemes that entitle Founder teams or managers to an increase of their equity, locks can be put on shares to prevent transfer by key team members, liens on shares that have been collateralised can be recorded on blockchain, etc. and budget towards the further open-source development of the SSE is a major component of our Proposal to The DAO.
 
