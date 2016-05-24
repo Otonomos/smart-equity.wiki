@@ -18,18 +18,22 @@ To bestow on the DTH the type of ownership rights that give traditional investor
 
 Whilst we coincide with the above legal analysis that The DAO, as currently coded, falls short of being a "body corporate" with legal personality separate from that of the DTH, we believe smart contracts can replicate the legacy shareholder rights, including the right to receive a pro-rated dividend and benefit in the economic upside from a sale of the projects the funded.
 
-The SSE is a key smart contract we interpose between The DAO and its portcos to automatically enforce payments of dividends ("the DAO%") and sale proceeds upon exit to the DTH and safeguarding their economic interest, without them in any way being shareholders in The DAO or The DAO itself becoming a legal separate entity.  In addition, it gives the DTH a trustless way of allocating working capital to the project they agreed to fund, and a tool to adjudicate spending at the portfolio company level.  Finally, it gives the DTH the ultimate power to pull the plug on projects by halting the drop feeding of the funds under the smart contract.  
+The SSE is a key smart contract we interpose between The DAO and its portfolio company investments to automatically enforce payments of dividends ("the DAO%") and sale proceeds upon exit to the DTH and safeguarding their economic interest, without them in any way being shareholders in The DAO or The DAO itself becoming a legal separate entity.  In addition, it gives the DTH a trustless way of allocating working capital to the project they agreed to fund, and a tool to adjudicate spending at the portfolio company level.  Finally, it gives the DTH the ultimate power to pull the plug on projects by halting the drop feeding of the funds under the smart contract.  
 
 At an operational level, the SSE is envisaged to work as follows according to the [concept code](https://github.com/Otonomos/smart-equity/blob/master/Contracts/SSE.sol) we posted in our GitHub:
 
 ![](https://github.com/Otonomos/smart-equity/blob/master/Flowcharts/ProcessFlowSSE.png)
 
 * To the left, we listed the Project Owner.  This can be either a legal entity, i.e. an incorporated real-world company, a virtual entity, being an unincorporated collaborative Ethereum project, or an individual, for instance a researcher of a project that contributes to Ethereum's core protocol.
-* The Project Owner adds four ingredients to the basic SSE smart contract creation: how much equity the Founders of the project retain, the accounts payable of the project, the revenue forecasts and the dividend terms.
-* Once the contract is authored, it constantly checks against the project's actual payables, P&L, and revenue metrics for the specified periods if time (only payables for the initial period 1 to n, and payables and receivables over the subsequent periods n to N).
+* The Project Owner adds four ingredients to the basic SSE smart contract creation: how much equity the Founders of the project retain, the accounts payable of the project, the revenue forecasts and dividend terms.
+* Once the contract is created, it goes into the "Funding Round" state where the DAO or any other investors can invest up to the total payables.  
+* Upon reaching the targeted budget the SSE Smart Contract comes alive and automates all payments and books sales revenue as receivables.
+* Typically a project during it's development state (Period 1 to n) would mostly be a cost center and dividends would not kick in until they turn profitable(Period n to N) as pre-agreed during the inception of the contract.
 * Revenue comes from the Consumers bottom centre.  These can be individuals or companies who pay for the Project's services.  In the digital context, this could be transactions volumes.  For more traditional businesses, this could be invoiced sales revenue from products or services it offers B2C or B2B.  Key is that all revenue flows back into the SSE.
 * This SSE is the central node of the scheme and is also the wallet into which the DTH, and possibly other parties such as traditional VCs or individuals that co-invest wit The DAO, dripfeed the working capital of project.
 * The SSE checks sales revenue against costs, distributes the surplus according to the agreed dividend split, which will reflect the pro rata funding by each of the participating investors, and ultimately apportions the sales proceeds when the project has an exit by way of trade sale or public offering, part of which will also fall to the Founders pro rata their stake in the Project.
+
+At this point it would be prudent to point out that the above design is still very much in its infancy and further research and analysis into how VCs actively manage their investments, needs to be done.  
 
 Further iterations of the SSE can include options schemes that entitle Founder teams or managers to an increase of their equity, locks can be put on shares to prevent transfer by key team members, liens on shares that have been collateralised can be recorded on blockchain, etc. and budget towards the further open-source development of the SSE is a major component of our Proposal to The DAO.
 
