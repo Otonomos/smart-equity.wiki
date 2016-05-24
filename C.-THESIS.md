@@ -7,3 +7,6 @@ Our thesis, which we hope to technologically fortify and legally validate, is th
 3. a high degree of safeguards about the DTH's individual participations can be achieved.
 
 Testing this will provide a template for all future DAOs, and hence ultimately benefit all participants in a post-capitalist, “participalist” economy in which those projects most people want to see happen get frictionlessly funded.
+
+
+[NEXT](https://github.com/Otonomos/smart-equity/wiki/D.-THE-LEGITIMACY-OF-THE-DAO-TOKEN-SALE)
