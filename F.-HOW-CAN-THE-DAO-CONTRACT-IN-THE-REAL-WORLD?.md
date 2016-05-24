@@ -1,6 +1,13 @@
 At its core, the SSE we proposed in Section E. can replicate the economic claims real-world investors enjoy when funding real-world businesses, without the need for the DTH to become shareholders or members in the DAO as a separate legal entity.
 
-In this context, there are many reasons why The DAO in itself may not want to incorporate as a legal entity.  Doing so would anchor it in a real-world jurisdiction and it is difficult to see how the thousands of DTH could reach consensus on what jurisdiction works for them from a regulatory and individual tax point of view.  Secondly, incorporation would inevitably lead to full disclosure of each and every DTH's personal details as shareholders or members, details which - even if masked at the blockchain level - would need to be disclosed in most jurisdictions' public company registries, which clashes with. Finally, incorporation would reintroduce the elements of centralisation such as Board of Directors which clashes with the idea that The DAO should as much as possible remain an non-intermediated projection of DTH wishes.
+### The DAO: Avoid Relapse 
+In this context, there are many reasons why The DAO itself may not want to incorporate as a legal entity.  
+
+1. Doing so would anchor it in a real-world jurisdiction and it is difficult to see how the thousands of DTH could reach consensus on what jurisdiction works for them from a regulatory and individual tax point of view. 
+ 
+2. Secondly, incorporation would inevitably lead to full disclosure of each and every DTH's personal details as shareholders or members, details which - even if masked at the blockchain level - would need to be disclosed in most jurisdictions' public company registries.
+
+3. Finally, incorporation would reintroduce the elements of centralisation such as Board of Directors which clashes with the idea that The DAO should as much as possible remain an non-intermediated projection of DTH wishes.
 
 In short, why go through the hoops engineering a new way to digitally crowdfund projects to then fall back on what would ultimately resemble a mutual fund-type pooled investment vehicle?
 
