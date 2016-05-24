@@ -33,4 +33,4 @@ At an operational level, the SSE is envisaged to work as follows according to th
 
 Further iterations of the SSE can include options schemes that entitle Founder teams or managers to an increase of their equity, locks can be put on shares to prevent transfer by key team members, liens on shares that have been collateralised can be recorded on blockchain, etc. and budget towards the further open-source development of the SSE is a major component of our Proposal to The DAO.
 
-[NEXT](https://github.com/Otonomos/smart-equity/wiki/F.-HOW-CAN-THE-DAO-CONTRACT-IN-THE-REAL-WORLD%3F)
+[Next - How can the DAO Contract in the Real World?](https://github.com/Otonomos/smart-equity/wiki/F.-HOW-CAN-THE-DAO-CONTRACT-IN-THE-REAL-WORLD%3F)
