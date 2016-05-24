@@ -8,4 +8,4 @@ We aimed to engineer this both legally and technologically such that there is no
 
 Finally, we outline the scope of the project Otonomos would wish to undertake on behalf of the DTH to legally fortity our solution and further develop its code repository, eating our own cake by making our budget for the projects subject to the smart contract checks and balances of the SSC.
 
-[NEXT](https://github.com/Otonomos/smart-equity/wiki/B.-INTRODUCTION)
+[Next - Introduction](https://github.com/Otonomos/smart-equity/wiki/B.-INTRODUCTION)
