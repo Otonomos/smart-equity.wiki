@@ -13,9 +13,13 @@
 * Dymon Asia Ventures in Singapore, an alternative assets manager with US$2.5 in Assets Under Management, is the second investor.
 
 ### Product
-* Otonomos offers a secure digital share wallet which serves both as a Know-Your-Customer/Anti-Money Laundering compliant registry of ownership as well as a mechanism for peer-to-peer transfer of private company shares by leveraging the Ethereum Blockchain.
-* As a user, the first step to get access to your share wallet, is to go through the onboarding process. This involves a typical AML / KYC check, after which a private share wallet is created.
+* Otonomos offers a secure digital share wallet which serves both as a Know-Your-Customer/Anti-Money Laundering compliant registry of ownership as well as a mechanism for peer-to-peer transfer of private company shares on the Ethereum blockchain.
+* As a user, the first step to get access to your share wallet is to go through the onboarding process. This involves a typical AML / KYC check, after which a private share wallet is created.
 * As part of the onboarding process, each user is assigned a randomly generated private key. This Private Key is the password with which a user can authorize any action on the dashboard.
+
+![dashboard](https://github.com/Otonomos/smart-equity/blob/master/Assets/15macbook-pro-retina.png)
+
+ANNEXES:
 
 [NEXT](https://github.com/Otonomos/smart-equity/wiki/The-SSE-Process-Flow)
 
