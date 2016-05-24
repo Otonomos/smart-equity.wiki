@@ -1,4 +1,4 @@
-### 1. The nature of a DAO token sale
+### 1. The nature of The DAO token sale
 
 Regulators look at The DAO token sale as a crowdsale. In this light, regulations governing crowdsales across jurisdictions make a fairly common distinction between reward-based vs. equity-based crowdfunding.
 
@@ -6,7 +6,7 @@ Reward-based crowdfunding is generally left largely unregulated. However, there 
 
 **Scenario 1: The DAO only funds unincorporated projects on Ethereum**
 
-A first scenario deals with The DAO's stated intent to fund unincorporated collaborative efforts on Ethereum.  In this case, there appears to be no formal stake by The DAO in the projects it funds, and the main economic motive for funding projects would appear to be the delayed gratification of expecting the price of Ether to rise as a result of more projects being built on Ethereum.   
+A first scenario deals with The DAO's stated intent to fund unincorporated collaborative efforts on Ethereum.  In this case, there appears to be no formal stake by The DAO in the projects it funds, and the main economic motive for funding projects would appear to be the delayed gratification from an expected Ether price rise as a result of more projects being built on Ethereum.   
 
 Whilst it can be argued that a token sale towards funding unincorporated collaborative efforts on Ethereum is more akin to a Kickstarter-type rewards-based crowdfunding campaign, in our analysis, the fact there is the expectation of a monetary reward from pro-rata ETH dividends accruing to individual DTHs, and that this reward - if it materialises - is ultimately convertible into fiat currency, significantly increases the risk that such token sale will be considered and equity-based crowdfunding campaign in which shares are offered to the public at large.  If so, regulators will consider The DAO and future DAO token offerings as an “investment” and securities regs will kick in.
 
