@@ -30,4 +30,4 @@
 
 ANNEXES:
 
-[Next - The SSE Process Flow](https://github.com/Otonomos/smart-equity/wiki/The-SSE-Process-Flow)
+[Next - Appendix Case 1](https://github.com/Otonomos/smart-equity/wiki/Z.-Appendix---Case-1:-Actual-Revenue-Falls-Short-of-Forecast)
