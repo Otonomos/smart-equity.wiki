@@ -37,7 +37,7 @@ At an operational level, the SSE is envisaged to work as follows:
 * This SSE is the central node of the scheme and is also the wallet into which the DTH, and possibly other parties such as traditional VCs or individuals that co-invest wit The DAO, dripfeed the working capital of project.
 * The SSE checks sales revenue against costs, distributes the surplus according to the agreed dividend split, which will reflect the pro rata funding by each of the participating investors, and ultimately apportions the sales proceeds when the project has an exit by way of trade sale or public offering, part of which will also fall to the Founders pro rata their stake in the Project.
 
-We have included 3 use cases in the Annex to this Proposal of how this control mechanism could work.  Please note that at this point the contract design is still very much a concept and further research and analysis into how VCs actively manage their investments needs to be done.
+We have included [3 use cases in the Annex to this Proposal](https://github.com/Otonomos/smart-equity/wiki/Z.-Appendix---Case-1:-Actual-Revenue-Falls-Short-of-Forecast) of how this control mechanism could work.  Please note that at this point the contract design is still very much a concept and further research and analysis into how VCs actively manage their investments needs to be done.
 
 Further iterations of the SSE can include options schemes that entitle Founder teams or managers to an increase of their equity, locks can be put on shares to prevent transfer by key team members, liens on shares that have been collateralised can be recorded on blockchain, etc. and budget towards the further open-source development of the SSE is a major component of our Proposal to The DAO.
 
