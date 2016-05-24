@@ -17,4 +17,4 @@ E. [How to Safeguard Tokenholders' Economic Claims?](https://github.com/Otonomos
 
 F. [How can the DAO Contract in the Real World?](https://github.com/Otonomos/smart-equity/wiki/F.-HOW-CAN-THE-DAO-CONTRACT-IN-THE-REAL-WORLD%3F)
 
-G. [Otonomos Proposal to the DAO](https://github.com/Otonomos/smart-equity/wiki/G.-OTONOMOS-PROPOSAL-TO-THE-DAO)
+G. [Otonomos Proposal to the DAO](https://github.com/Otonomos/smart-equity/wiki/G.-Proposal-to-The-DAO)
