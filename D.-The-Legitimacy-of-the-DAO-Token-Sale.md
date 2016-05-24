@@ -18,7 +18,7 @@ Such laws are also meant to mitigate the risk of litigation against The DAO. As 
 
 The Ethereum Foundation itself and its principals took ample precaution in this respect: the legal template for its initial coin offering, albeit expensive, significantly helped mitigate the legal risks from Ether nosediving and disgruntled token holders suing.
 
-**Towards a DAO portal**
+### 2.  **Towards a licensed DAO portal**
 
 The example of the Foundation shows that adherence to existing securities laws does not have to stand in the way of radical innovation.  The DAO may have acted with more disregard for applicable laws and it may ultimately be the very authors of its smart contract who could be found in breach of securities laws if regulators were to decide to take enforcement action.  This is a price no intrepid entrepreneur should have to pay.
 
