@@ -28,4 +28,4 @@ Such approach, whilst keeping the decentralised nature of the token sale and the
 
 As part of our proposal to The DAO, we have included a comparison of favourable jurisdictions in which such DAO portal could be hosted.  Otonomos itself is considering using its London entity for this purpose and is including Singapore and even the U.S. in its review.
 
-[Next - How to Safeguard Tokenholders' Economic Claims?](https://github.com/Otonomos/smart-equity/wiki/E.--HOW-TO-SAFEGUARD-TOKENHOLDERS'-ECONOMIC-CLAIMS%3F)
+[Next - How to Safeguard Tokenholders' Economic Claims?](https://github.com/Otonomos/smart-equity/wiki/E.-How-to-Safeguard-Tokenholders'-Economics-Claims%3F)
