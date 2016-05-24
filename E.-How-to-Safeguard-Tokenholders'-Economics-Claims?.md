@@ -4,7 +4,7 @@ Our thesis is that whilst this is doable, it is neither necessary nor desirable,
 
 **1.  Is The DAO a Legal Persona?**
 
-Preston Byrne, in his blog post quoted [above](https://prestonbyrne.com/2016/05/17/thedao-dont-walk-away-restructure/), states that the DAO is not a "legal person", which he defines as having its "own agency" allowing it to e.g. own property or perform "legally meaningful actions".
+First, we need to examine if The DAO is a body corporate.  In this respect, Preston Byrne, in his blog post quoted [above](https://prestonbyrne.com/2016/05/17/thedao-dont-walk-away-restructure/), probably correctly states that the DAO is not a "legal person", which he defines as having its "own agency" allowing it to e.g. own property or perform "legally meaningful actions".
 
 One reason why there is no legal personality is that there is no "agreement, in the traditional sense, between its members" (i.e. the DTH).  He continues:
 
