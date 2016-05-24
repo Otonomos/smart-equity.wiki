@@ -62,8 +62,8 @@ This validation would include:
 
 **Estimated budget**
 
-* We estimate for an overall budget of **US00,000**.  
-* We propose a tiered funding with a first tranche of US$200,000 by end of May and a further tranche of US$300,000 by end June, subject to the deliverables specified under the section on “Timeline” below.  
+* We estimate for an overall budget of **US$ 500,000**.  
+* We propose a tiered funding with a first tranche of US$ 200,000 by end of May and a further tranche of US$300,000 by end June, subject to the deliverables specified under the section on “Timeline” below.  
 
 ### c.  Accountability and Deliverable
 
