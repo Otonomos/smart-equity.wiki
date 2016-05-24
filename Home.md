@@ -5,16 +5,16 @@
 
 TABLE OF CONTENTS
 
-A. [SUMMARY](https://github.com/Otonomos/smart-equity/wiki/A.--SUMMARY)
+A. [Summary](https://github.com/Otonomos/smart-equity/wiki/A.--SUMMARY)
 
-B. [INTRODUCTION](https://github.com/Otonomos/smart-equity/wiki/B.-INTRODUCTION)
+B. [Introduction](https://github.com/Otonomos/smart-equity/wiki/B.-INTRODUCTION)
 
-C. [THESIS](https://github.com/Otonomos/smart-equity/wiki/C.-THESIS)
+C. [Thesis](https://github.com/Otonomos/smart-equity/wiki/C.-THESIS)
 
-D. [THE LEGITIMACY OF THE DAO TOKEN SALE](https://github.com/Otonomos/smart-equity/wiki/D.-THE-LEGITIMACY-OF-THE-DAO-TOKEN-SALE)
+D. [The Legitimacy of the DAO Token Sale](https://github.com/Otonomos/smart-equity/wiki/D.-THE-LEGITIMACY-OF-THE-DAO-TOKEN-SALE)
 
-E. [HOW TO SAFEGUARD THE TOKENHOLDERS' ECONOMIC CLAIMS?](https://github.com/Otonomos/smart-equity/wiki/E.--HOW-TO-SAFEGUARD-TOKENHOLDERS'-ECONOMIC-CLAIMS%3F)
+E. [How to Safeguard Tokenholders' Economic Claims?](https://github.com/Otonomos/smart-equity/wiki/E.--HOW-TO-SAFEGUARD-TOKENHOLDERS'-ECONOMIC-CLAIMS%3F)
 
-F. [HOW CAN THE DAO CONTRACT IN THE REAL WORLD?](https://github.com/Otonomos/smart-equity/wiki/F.-HOW-CAN-THE-DAO-CONTRACT-IN-THE-REAL-WORLD%3F)
+F. [How can the DAO Contract in the Real World?](https://github.com/Otonomos/smart-equity/wiki/F.-HOW-CAN-THE-DAO-CONTRACT-IN-THE-REAL-WORLD%3F)
 
-G. [OTONOMOS PROPOSAL TO THE DAO](https://github.com/Otonomos/smart-equity/wiki/G.-OTONOMOS-PROPOSAL-TO-THE-DAO)
+G. [Otonomos Proposal to the DAO](https://github.com/Otonomos/smart-equity/wiki/G.-OTONOMOS-PROPOSAL-TO-THE-DAO)
