@@ -1,34 +1,22 @@
-At its core, the SSE we proposed in Section E. can replicate the economic claims real-world investors have when funding real-world businesses without the need for the DTH to become shareholders or members in the DAO as a separate legal entity.  
+At its core, the SSE we proposed in Section E. can replicate the economic claims real-world investors enjoy when funding real-world businesses, without the need for the DTH to become shareholders or members in the DAO as a separate legal entity.
 
-However, underlying the economic claims that can be replicated are 
+In this context, there are many reasons why The DAO in itself may not want to incorporate as a legal entity.  Doing so would anchor it in a real-world jurisdiction and it is difficult to see how the thousands of DTH could reach consensus on what jurisdiction works for them from a regulatory and individual tax point of view.  Secondly, incorporation would inevitably lead to full disclosure of each and every DTH's personal details as shareholders or members, details which - even if masked at the blockchain level - would need to be disclosed in most jurisdictions' public company registries, which clashes with. Finally, incorporation would reintroduce the elements of centralisation such as Board of Directors which clashes with the idea that The DAO should as much as possible remain an non-intermediated projection of DTH wishes.
 
-the legal safeguards the DAO resulting from from entering into contracts and 
+In short, why go through the hoops engineering a new way to digitally crowdfund projects to then fall back on what would ultimately resemble a mutual fund-type pooled investment vehicle?
 
-as part of the safeguards parties negotiate 
-What it does not solve is the legal equation of how The DAO, void of legal persona, can enter into contracts, including how it can initiate lawsuits or be sued itself.
+However, there is a major trade-off: if the DAO is void of legal persona, it cannot enter into contracts, and it can't sue. Essentially, as a vehicle for investing in real-world companies, it is impotent.
 
-The answer is that it cannot, at least not without the help of an agent.  Such agent can be appointed on behalf of the DTH  
+### Meet DAT
+It is at this stage that we like to introduce DAT: our Decentralised Autonomous Trust, a modified version of our company smart contracts that enable the DTH, as beneficiaries of a real-world trust, to replicate the voting rights as if they were shareholders in an actual company, without there being a formal legal relationship between the DTH.
 
-However, the tried-and-tested common law trust 
-has long solved the relationship between a group of disparate individuals 
-
-
- we first settle a with the DTHs as as beneficiaries, and then put a smart contract at work to 
-
-To avoid the risk of creeping centralisation resulting from appointing such agent to act on the DTH's behalf,
-
-As beneficiaries, DTH put the assets held in trust to work 
-
-on the DTH pledge their DAOtokens to the trust and appoint a trustee to put the
-
-, whilst Trust Tokens on a snart represent their respective claims as beneficiaries to the assets held in trust, assets which the appointed trustee is mandated to put at work on their behalf.
-
-
-the DTH are beneficiaries of a trust that puts their assets to work, without however centralising all economic and political decision making in the hands of the trustee.  
-
-
-Combined with the SSE, this Trust Smart Contract removes or at least aims to dramatically diminish the classic agency problem identified in economics, in which an agent in possession of asymmetric information can extract excessive rents from its principals and - in the worst of cases - run away with funds he or she has been entrusted with.
-
+In essence, the DAT is an Ethereum-powered version of the tried-and-tested common law trust, but with smart contracts removing the element of centralisation of economic and political power vested in the traditional trustee.  
 
 ![](https://raw.githubusercontent.com/Otonomos/smart-equity/master/Flowcharts/DAO%20Trust.png)
-Full image: https://raw.githubusercontent.com/Otonomos/smart-equity/master/Flowcharts/DAO%20Trust.png
+
+* A DAT is a real-world trust settled on behalf of the DTH as its beneficiaries.
+* Trust Tokens track who is a beneficiary and are linked to those DTH who funded the DAT with Ether.   
+* These Ether are earmarked by The DAO or a subset of DTH towards investment in real world, offline projects.  As a result of the trust itself being a real-world entity, it can enter into contracts, open fiat bank accounts, etc.
+* As beneficiaries in the trust, DTH can receive dividends from the assets the trust invests on its behalf, and ultimately benefit from sales proceeds upon exit of any of its portfolio companies.
+* The DAT Resolution contract, the basic concept code of which we post for review here, ensures the real-world trustee (an authorised trust service provider e.g, Otonomos (Hong Kong) Limited), is at the full mercy of the DTH, who can appoint and remove trustees by consensus amongst the entire DTH or the subset of DTH who funded the trust.
+* In this respect, the SSE discussed above (see   ) gives beneficiaries a tool to control the budget and funding at the trust level, in addition to the portfolio company level.
+* Know-Your-Customer is done at the trust level, with the trust smart contract conducting a KYC check on the beneficiaries of the trust.  However the identity of the beneficiaries can in most circumstances remain undisclosed to the public, with only the trust company having access to beneficiaries' data (data which at Otonomos we encrypt and store on IPFS in the context of company incorporations).
