@@ -27,3 +27,5 @@ As painful as it may seem to purists, we advocate token sales to migrate to lice
 Such approach, whilst keeping the decentralised nature of the token sale and the funding proceeds fully intact, would lend a regulatory umbrella under which the offering can be legitimately conducted.  
 
 As part of our proposal to The DAO, we have included a comparison of favourable jurisdictions in which such DAO portal could be hosted.  Otonomos itself is considering using its London entity for this purpose and is including Singapore and even the U.S. in its review.
+
+[NEXT](https://github.com/Otonomos/smart-equity/wiki/E.--HOW-TO-SAFEGUARD-TOKENHOLDERS'-ECONOMIC-CLAIMS%3F)
