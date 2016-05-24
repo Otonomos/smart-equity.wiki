@@ -36,4 +36,4 @@
 
 ANNEXES:
 
-[NEXT](https://github.com/Otonomos/smart-equity/wiki/The-SSE-Process-Flow)
+[Next - The SSE Process Flow](https://github.com/Otonomos/smart-equity/wiki/The-SSE-Process-Flow)
