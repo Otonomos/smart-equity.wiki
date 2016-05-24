@@ -16,10 +16,24 @@
 * Otonomos offers a secure digital share wallet which serves both as a Know-Your-Customer/Anti-Money Laundering compliant registry of ownership as well as a mechanism for peer-to-peer transfer of private company shares on the Ethereum blockchain.
 * As a user, the first step to get access to your share wallet is to go through the onboarding process. This involves a typical AML / KYC check, after which a private share wallet is created.
 * As part of the onboarding process, each user is assigned a randomly generated private key. This Private Key is the password with which a user can authorize any action on the dashboard.
+* In order to make it easier to remember or store the private key, it is encrypted into a 12 word phrase, which is easier to store and retrieve.
+* From the dashboard, users can manage any company or shareholding, significantly simplifying portfolio management for fund managers, adminstrators, and trustees.
 
 ![dashboard](https://github.com/Otonomos/smart-equity/blob/master/Assets/15macbook-pro-retina.png)
+
+* There are five main tabs on the dashboard:
+- Overview
+- Share Wallet
+- Capitalization Table
+- Fundraising
+- Boardroom
+- Documents
+
+* Through these tabs, users can manage their shareholding in a company. For example, it is possible to see the exact current status of each company, and see the entire history of how a company developed over time. A document room enables retrieval of all relevant company documents, which are stored in encrypted format.
+* The power of smart contracts becomes clear in the transfer, fundraising, and boardroom functions. As the governance rights of each shareholder is programmed into smart contracts on the blockchain, it is possible to issue and sign board or shareholder resolutions, appoint or remove a Director, transfer shares to a new or existing shareholder, and even raise new equity funding with only internet access and each relevant user’s Private Key.
+
+
 
 ANNEXES:
 
 [NEXT](https://github.com/Otonomos/smart-equity/wiki/The-SSE-Process-Flow)
-
