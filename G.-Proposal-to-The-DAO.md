@@ -62,8 +62,8 @@ This validation would include:
 
 **Estimated budget**
 
-* We estimate for an overall budget of **US$ 500,000**.  
-* We propose a tiered funding with a first tranche of US$ 200,000 by end of May and a further tranche of US$300,000 by end June, subject to the deliverables specified under the section on “Timeline” below.  
+* We estimate for an overall budget of **US$ 520,000**.  We have provided a breakdown of this budget [here](https://docs.google.com/spreadsheets/d/1B4DfumV2GetKNhadC_PWug50U8n-hsjWiEoLTlt1KC0/edit?ts=57443f35#gid=0). 
+* We propose a tiered funding with a first tranche of US$ 200,000 by end of May and a further tranche of US$320,000 by end June, subject to the deliverable specified under the section on “Timeline” below.  
 
 ### c.  Accountability and Deliverable
 
@@ -73,12 +73,9 @@ We would make our findings and results, including model code that takes into acc
 
 ### d.  Timeline
 
-We have already reached out to some of the world’s most respected legal authorities on trust structures, have put request for proposal out to 5 top tier global legal firms, and are liaising with Stanford University’s CodeX Smart Contracts group, where the idea for Otonomos was born back in 2014, to provide research assistance and legal support.  
+* On the legal side, we have already reached out to some of the world’s most respected legal authorities on trust structures, and have put requests for proposal out to 5 top tier global legal firms.  In addition, we are liaising with Stanford University’s CodeX Smart Contracts group, where the idea for Otonomos was born back in 2014, to provide research assistance and legal support.  With this in mind, we aim to have preliminary results published by the middle of July, with a settled legal template by September.
 
-Our CEO will take personal ownership of this project and we aim to have preliminary results published by the middle of June, with a settled legal template by September.
-
-On the development side, we aim to launch a beta dashboard for the governance of The DAO in **early July**, with further releases such as the SSE Smart Contract(s) and the corresponding front-end interface.  This schedule will be in lockstep with the legal comfort we receive on how we can structure real-world investments for The DAO.
-
+* On the development side, we aim to launch a beta dashboard for the governance of The DAO by **mid-July**.  Further monthly releases are scheduled to include the SSE Smart Contract(s) and corresponding front-end interface for both The DAO and the DAT.
 
 
 [Next - ANNEXES](https://github.com/Otonomos/smart-equity/wiki/Z.-Appendix---Case-1:-Actual-Revenue-Falls-Short-of-Forecast)
