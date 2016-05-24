@@ -22,17 +22,18 @@
 ![dashboard](https://github.com/Otonomos/smart-equity/blob/master/Assets/15macbook-pro-retina.png)
 
 * There are five main tabs on the dashboard:
-- Overview
-- Share Wallet
-- Capitalization Table
-- Fundraising
-- Boardroom
-- Documents
+    Overview
+    Share Wallet
+    Capitalization Table
+    Fundraising
+    Boardroom
+    Documents
 
 * Through these tabs, users can manage their shareholding in a company. For example, it is possible to see the exact current status of each company, and see the entire history of how a company developed over time. A document room enables retrieval of all relevant company documents, which are stored in encrypted format.
 * The power of smart contracts becomes clear in the transfer, fundraising, and boardroom functions. As the governance rights of each shareholder is programmed into smart contracts on the blockchain, it is possible to issue and sign board or shareholder resolutions, appoint or remove a Director, transfer shares to a new or existing shareholder, and even raise new equity funding with only internet access and each relevant user’s Private Key.
+* The Otonomos dashboard sits almost entirely client-side, with only trivial functions such as graphic assets living on AWS.  Our tech stack looks as follows:
 
-
+![Otonomos tech stack](https://github.com/Otonomos/smart-equity/blob/master/Assets/Tech%20stack.png)
 
 ANNEXES:
 
