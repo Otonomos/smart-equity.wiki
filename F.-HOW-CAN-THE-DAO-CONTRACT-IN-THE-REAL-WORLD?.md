@@ -21,8 +21,8 @@ In essence, the DAT is an Ethereum-powered version of the tried-and-tested commo
 ![](https://raw.githubusercontent.com/Otonomos/smart-equity/master/Flowcharts/DAO%20Trust.png)
 
 * A DAT is a real-world trust settled on behalf of the DTH as its beneficiaries.
-* Trust Tokens track who is a beneficiary and are linked to those DTH who funded the DAT with Ether.   
-* These Ether are earmarked by The DAO or a subset of DTH towards investment in real world, offline projects.  As a result of the trust itself being a real-world entity, it can enter into contracts, open fiat bank accounts, etc.
+* Trust Tokens track beneficiary identities and are directly linked to the DAO tokens of DTH who have funded the DAT.
+* The Ether sent to the DAO is earmarked by The DAO or a subset of DTH for investment in real world, offline projects.  As a result of the trust itself being a real-world entity, it can enter into contracts, open fiat bank accounts, etc.
 * As beneficiaries in the trust, DTH can receive dividends from the assets the trust invests on its behalf, and ultimately benefit from sales proceeds upon exit of any of its portfolio companies.
 * The DAT Resolution smart contract, the basic concept code of which we post for review [here](https://github.com/Otonomos/smart-equity/blob/master/Contracts/TrustReso.sol), ensures the real-world trustee (an authorised trust service provider e.g, Otonomos (Hong Kong) Limited), is at the full mercy of the DTH, who can appoint and remove trustees by consensus amongst the entire DTH or the subset of DTH who funded the trust.
 * In this respect, the [SSE discussed above](https://github.com/Otonomos/smart-equity/wiki/E.--HOW-TO-SAFEGUARD-TOKENHOLDERS'-ECONOMIC-CLAIMS%3F) gives beneficiaries a tool to control the budget and funding at the trust level, in addition to the portfolio company level.
