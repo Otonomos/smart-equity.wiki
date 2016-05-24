@@ -31,4 +31,4 @@ Combined with the SSE, this Trust Smart Contract removes or at least aims to dra
 
 
 
-![](https://github.com/Otonomos/smart-equity/blob/master/Flowcharts/DAO%20Trust%20structure.png)
+![](https://raw.githubusercontent.com/Otonomos/smart-equity/master/Flowcharts/DAO%20Trust.png)
