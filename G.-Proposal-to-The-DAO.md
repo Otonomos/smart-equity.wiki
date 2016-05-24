@@ -73,9 +73,9 @@ We would make our findings and results, including model code that takes into acc
 
 ### d.  Timeline
 
-* On the legal side, we have already reached out to some of the world’s most respected legal authorities on trust structures, and have put requests for proposal out to 5 top tier global legal firms.  In addition, we are liaising with Stanford University’s CodeX Smart Contracts group, where the idea for Otonomos was born back in 2014, to provide research assistance and legal support.  With this in mind, we aim to have preliminary results published by the middle of July, with a settled legal template by September.
+* On the legal side, we have already reached out to some of the world’s most respected legal authorities on trust structures, and have put requests for proposal out to 5 top tier global legal firms.  In addition, we are liaising with Stanford University’s CodeX Smart Contracts group, where the idea for Otonomos was born back in 2014, to provide research assistance and legal support.  With this in mind, we aim to have preliminary results published by **mid-July**, with a **settled legal template by September**.
 
-* On the development side, we aim to launch a beta dashboard for the governance of The DAO by **mid-July**.  Further monthly releases are scheduled to include the SSE Smart Contract(s) and corresponding front-end interface for both The DAO and the DAT.
+* On the development side, we aim to launch a beta dashboard for the governance of The DAO by **mid-July**.  Further **monthly releases** are scheduled to include the SSE Smart Contract(s) and corresponding front-end interface for both The DAO and the DAT.
 
 
 [Next - ANNEXES](https://github.com/Otonomos/smart-equity/wiki/Z.-Appendix---Case-1:-Actual-Revenue-Falls-Short-of-Forecast)
