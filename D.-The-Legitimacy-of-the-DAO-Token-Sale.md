@@ -1,8 +1,8 @@
 ### 1. The nature of The DAO token sale
 
-Regulators look at The DAO token sale as a crowdsale. In this light, regulations governing crowdsales across jurisdictions make a fairly common distinction between reward-based vs. equity-based crowdfunding.
+Regulators look at The DAO token sale as a crowd sale. In this light, regulations governing crowdsales across jurisdictions make a fairly common distinction between reward-based vs. equity-based crowdfunding.
 
-Reward-based crowdfunding is generally left largely unregulated. However, there is legal precendent, especially in the United States, that any campaign in which contributors receive what smells, looks and feels like a “share” will be seen as an investment and therefore subjected to the full weight of applicable securities laws. This typically includes rules on who can and cannot be canvassed, the degree of accreditation of those who can ultimately invest, what degree of disclosure is required, who can sponsor the actual offering, etc.
+Reward-based crowdfunding is generally left largely unregulated. However, there is legal precedent, especially in the United States, that any campaign in which contributors receive what smells, looks and feels like a “share” will be seen as an investment and therefore subjected to the full weight of applicable securities laws. This typically includes rules on who can and cannot be canvassed, the degree of accreditation of those who can ultimately invest, what degree of disclosure is required, who can sponsor the actual offering, etc.
 
 **Scenario 1: The DAO only funds unincorporated projects on Ethereum**
 
@@ -14,7 +14,7 @@ However, in our analysis, the fact there is the expectation of a monetary reward
 
 The above analysis applies more forcefully if the DTH were to agree that The DAO’s funding should go beyond pure digital collaborative efforts and include some sort of exposure to real-world companies.  In such scenario, the need for safeguards for the DTH as investors may actually make it desirable — rather than merely painful — for existing securities laws to kick in.  
 
-Such laws are also meant to mitigate the risk of litigation against The DAO. As it is doubtful that The DAO has legal personality in itself, such litigation is likely to "pierce the DAO veil" and go after the actual developers of The DAO’s smart contract who are likely to be seen as the "promotors" of the token sale.  As long as the token sale was done in accordance with applicable laws, no investor should be able to turn against them and sue for damages in case the investment turned sour.  
+Such laws are also meant to mitigate the risk of litigation against The DAO. As it is doubtful that The DAO has legal personality in itself, such litigation is likely to "pierce the DAO veil" and go after the actual developers of The DAO’s smart contract who are likely to be seen as the "promoters" of the token sale.  As long as the token sale was done in accordance with applicable laws, no investor should be able to turn against them and sue for damages in case the investment turned sour.  
 
 The Ethereum Foundation itself and its principals took ample precaution in this respect: the legal template for its initial coin offering, albeit expensive, significantly helped mitigate the legal risks from Ether nosediving and disgruntled token holders suing.
 
