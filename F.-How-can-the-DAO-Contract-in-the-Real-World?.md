@@ -7,7 +7,7 @@ Indeed, there are many reasons why The DAO itself may not want to incorporate as
  
 2. Secondly, incorporation would inevitably lead to full disclosure of each and every DTH's personal details as shareholders or members, details which - even if masked at the blockchain level - would need to be disclosed in most jurisdictions' public company registries.
 
-3. Finally, incorporation would reintroduce the elements of centralisation such as Board of Directors which clashes with the idea that The DAO should as much as possible remain an non-intermediated projection of DTH wishes.
+3. Finally, incorporation would reintroduce the elements of centralisation such as Board of Directors which clashes with the idea that The DAO should as much as possible remain a non-intermediated projection of DTH wishes.
 
 In short, why go through the hoops engineering a new way to digitally crowdfund projects to then fall back on what would ultimately resemble a mutual fund-type pooled investment vehicle?
 
