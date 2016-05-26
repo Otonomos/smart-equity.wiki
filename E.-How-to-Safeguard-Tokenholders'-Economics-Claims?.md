@@ -16,7 +16,7 @@ This logic seems to imply that, in order to bestow on the DTH the type of owners
 
 **2.  Introducing Smart Synthetic Equity**
 
-Whilst we coincide that The DAO, as currently coded, falls short of being a "body corporate", we believe traditional shareholder rights, including their right to receive a pro-rated dividend and benefit in the economic upside from a sale of the projects the funded, can be replicated without The DAO itself acquiring legal personality.
+Whilst we coincide that The DAO, as currently coded, falls short of being a "body corporate", we believe traditional shareholder rights, including their right to receive a pro-rated dividend and benefit in the economic upside from a sale of the projects the DAO funds, can be replicated without The DAO itself acquiring legal personality.
 
 We propose to achieve this by deploying a Smart Synthetic Equity ("SSE") smart contract, for which we provided the [concept code](https://github.com/Otonomos/smart-equity/blob/master/Contracts/SSE.sol) in our GitHub.  
 
