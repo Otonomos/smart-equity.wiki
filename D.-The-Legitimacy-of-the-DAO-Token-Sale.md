@@ -16,7 +16,7 @@ The above analysis applies more forcefully if the DTH were to agree that The DAO
 
 Such laws are also meant to mitigate the risk of litigation against The DAO. As it is doubtful that The DAO has legal personality in itself, such litigation is likely to "pierce the DAO veil" and go after the actual developers of The DAO’s smart contract who are likely to be seen as the "promoters" of the token sale.  As long as the token sale was done in accordance with applicable laws, no investor should be able to turn against them and sue for damages in case the investment turned sour.  
 
-The Ethereum Foundation itself and its principals took ample precaution in this respect: the legal template for its initial coin offering, albeit expensive, significantly helped mitigate the legal risks from Ether nosediving and disgruntled token holders suing.
+The Ethereum Foundation itself and its principals took ample precaution in this respect: the legal template for its initial coin offering, albeit expensive, significantly helped mitigate the legal risks from disgruntled token holders suing in case Ether took a nosedive.
 
 ### 2.  **Towards a licensed DAO portal**
 
