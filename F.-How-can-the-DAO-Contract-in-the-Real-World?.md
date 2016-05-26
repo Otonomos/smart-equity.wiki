@@ -9,7 +9,7 @@ Indeed, there are many reasons why The DAO itself may not want to incorporate as
 
 3. Finally, incorporation would reintroduce the elements of centralisation such as Board of Directors which clashes with the idea that The DAO should as much as possible remain a non-intermediated projection of DTH wishes.
 
-In short, why go through the hoops engineering a new way to digitally crowdfund projects only to then relapse unto a structure that would ultimately resemble a mutual fund-type pooled investment vehicle?
+In short, why go through the hoops engineering a new way to digitally crowdfund projects only to then relapse into a structure that would ultimately resemble a mutual fund-type pooled investment vehicle?
 
 However, there is a major trade-off: if the DAO is void of legal persona, it cannot enter into contracts, and it can't sue. Essentially, as a vehicle for investing in real-world companies, it is impotent.
 
