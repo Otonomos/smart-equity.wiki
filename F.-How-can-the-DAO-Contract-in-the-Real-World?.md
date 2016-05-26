@@ -11,7 +11,7 @@ Indeed, there are many reasons why The DAO itself may not want to incorporate as
 
 In short, why go through the hoops engineering a new way to digitally crowdfund projects only to then relapse into a structure that would ultimately resemble a mutual fund-type pooled investment vehicle?
 
-However, there is a major trade-off: if the DAO is void of legal persona, it cannot enter into contracts, and it can't sue. Essentially, as a vehicle for investing in real-world companies, it is impotent.
+However, there is a major trade-off: if the DAO is indeed void of legal persona, it cannot enter into contracts, and it can't sue. Essentially, as a vehicle for investing in real-world companies, it is impotent.
 
 ### Meet DAT
 It is at this stage that we like to introduce DAT: our Decentralised Autonomous Trust, a modified version of our company smart contracts that enable the DTH, as beneficiaries of a real-world trust, to replicate the voting rights as if they were shareholders in an actual company, without there being a formal legal relationship between the DTH.
