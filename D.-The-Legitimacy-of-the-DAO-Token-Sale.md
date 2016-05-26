@@ -2,7 +2,7 @@
 
 Regulators look at The DAO token sale as a crowd sale. In this light, regulations governing crowdsales across jurisdictions make a fairly common distinction between reward-based vs. equity-based crowdfunding.
 
-Reward-based crowdfunding is generally left largely unregulated. However, there is legal precedent, especially in the United States, that any campaign in which contributors receive what smells, looks and feels like a “share” will be seen as an investment and therefore subjected to the full weight of applicable securities laws. This typically includes rules on who can and cannot be canvassed, the degree of accreditation of those who can ultimately invest, what degree of disclosure is required, who can sponsor the actual offering, etc.
+Reward-based crowdfunding is generally left largely unregulated. However, there is legal precedent, especially in the United States, that any campaign in which contributors receive what smells, looks and feels like a “share” will be seen as an investment and therefore subjected to the full weight of applicable securities laws. These laws typically include rules on who can and cannot be canvassed, the degree of accreditation of those who can ultimately invest, what degree of disclosure is required, who can sponsor the actual offering, etc.
 
 **Scenario 1: The DAO only funds unincorporated projects on Ethereum**
 
