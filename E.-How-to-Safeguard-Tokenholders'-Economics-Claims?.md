@@ -1,4 +1,4 @@
-In this chapter, we ask if by affording both DTH and The DOA's sponsors the protections under existing securities laws, we oblige The DAO itself to become an incorporated entity and its token holders shareholder-members?
+In this chapter, we ask if by affording both DTH and The DAO's sponsors the protections under existing securities laws, we oblige The DAO itself to become an incorporated entity and its token holders shareholder-members?
 
 Our thesis is that whilst this is doable, it is neither necessary nor desirable, and we propose a specific smart contract that aims to replicate the safeguards and rights shareholders enjoy under traditional corporate law to DTH in a non-incorporated DAO.
 
