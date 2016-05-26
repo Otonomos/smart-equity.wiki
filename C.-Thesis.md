@@ -2,7 +2,7 @@ Our thesis, which we hope to technologically fortify and legally validate, is th
 
 1. The DAO, in contrast to what many seem to assume, does not need to become a body corporate in its own right in order to fund projects, including offline projects; and
 
-2. that despite this lack of legal personality, dividends from the projects The DAO funds can flow back to the DTH without them being shareholders or members of a body corporate; and 
+2. that despite this lack of legal personality, dividends and exit proceeds from the projects The DAO funds can flow back to the DTH without them being shareholders or members of a body corporate; and 
 
 3. a high degree of safeguards about the DTH's individual participation can be achieved.
 
