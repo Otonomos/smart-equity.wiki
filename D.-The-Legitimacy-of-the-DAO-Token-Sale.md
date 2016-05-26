@@ -24,7 +24,7 @@ The example of the Foundation shows that adherence to existing securities laws d
 
 As painful as it may seem to purists, we advocate token sales to migrate to licensed crowdfunding platforms, whereby the platform sponsor is conducting the sale under its regulatory umbrella, and even provide the DAOs with the tools to accredit investors, build the offering's book and govern itself by way of a smart-contract powered boardroom.  
 
-Such approach, whilst keeping the decentralised nature of the token sale and the funding proceeds fully intact, would lend a regulatory umbrella under which the offering can be legitimately conducted.  
+Such approach, whilst keeping the decentralised nature of the token sale and the funding proceeds fully intact, would provide a regulatory umbrella under which the offering can be legitimately conducted.  
 
 With this in mind, Otonomos is in the process of applying for a crowdfunding license for its London entity and is including Singapore and even the U.S. in its review of possible other jurisdictions.
 
